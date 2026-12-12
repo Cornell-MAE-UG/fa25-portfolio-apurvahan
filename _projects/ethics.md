@@ -2,7 +2,6 @@
 layout: project
 title: MAE 4300 Essay
 description: Essay summarizing some takeaways from this class. 
-image: /assets/images/fluid-dissection.png
 ---
 
 Ethical issues are often framed as black-and-white issues that can be written as clear standards that engineers and other parties must hold themselves accountable to. However, when it comes to the implementation of standards and making those decisions, it can be hard to figure out what to prioritize and classify as ethical, as the interests of different groups involved can become conflicting and complicated. We discuss this in class regarding issues ranging from Boeing and the MCAS system, emissions from rockets, construction of wind turbines, and more.
